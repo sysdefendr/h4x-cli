@@ -14,6 +14,7 @@ Modules:
   comment-scraper   Extract comments from web pages and common application files
   kerb-target-gen   Extract usernames from Kerbrute userenum output
   masscan-to-csv    Convert Masscan -oL output to a scope-aware CSV report
+  pass-gen          Generate four-word laptop passphrases with ease
 Global options:
   -h, --help        Show this help menu
   -v, --version     Show the installed version
